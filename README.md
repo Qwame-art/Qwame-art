@@ -1,4 +1,4 @@
-👋 Hi, I'm Quame-art!
+👋 Hi, I'm Qwame-art!
 
 💻 Computer Science Student | Aspiring Cybersecurity Professional
 
